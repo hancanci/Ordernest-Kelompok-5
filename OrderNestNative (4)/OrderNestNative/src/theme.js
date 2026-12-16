@@ -1,0 +1,1 @@
+export const C={bg:'#FFF8ED',surface:'#FFFFFF',surface2:'#F7F0E5',green:'#006E2D',greenDark:'#002109',greenSoft:'#C5FFC8',text:'#292524',muted:'#7C7674',line:'#E8E2D7',amber:'#F59E0B',amberSoft:'#FFEEDE',red:'#BA1A1A'};
